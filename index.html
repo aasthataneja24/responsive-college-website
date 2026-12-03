@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fb;
+            color: #333;
+        }
+
+        header {
+            background-color: #142850;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        nav a:hover {
+            color: #ffcc70;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #142850, #27496d);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            background-color: #ffcc70;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #142850;
+            margin-bottom: 20px;
+        }
+
+        .courses {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #ddd;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            color: #27496d;
+            margin-bottom: 12px;
+        }
+
+        .campus {
+            background-color: #eaf0f8;
+        }
+
+        .contact {
+            background-color: white;
+        }
+
+        footer {
+            background-color: #142850;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .courses {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Aurevia College</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="hero" id="home">
+            <h1>Welcome to Aurevia College</h1>
+            <p>Building Knowledge, Skills and Bright Futures</p>
+            <button onclick="location.href='#courses'">
+                Explore Courses
+            </button>
+        </div>
+
+        <section id="about">
+            <h2>About Our College</h2>
+            <p>
+                Aurevia College provides quality education and a supportive
+                learning environment. We encourage students to develop
+                knowledge, creativity and practical skills.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+
+            <div class="courses">
+
+                <div class="card">
+                    <h3>Computer Science</h3>
+                    <p>Learn programming, software development and technology.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Engineering</h3>
+                    <p>Develop technical knowledge and practical skills.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Business Studies</h3>
+                    <p>Explore management, leadership and entrepreneurship.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="campus">
+            <h2>Campus Life</h2>
+            <p>
+                Experience exciting events, student activities,
+                cultural programs and a vibrant campus environment.
+            </p>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@aureviacollege.com</p>
+            <p>Phone: +91 9876543210</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Chitkara College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
